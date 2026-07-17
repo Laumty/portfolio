@@ -46,7 +46,7 @@ const projects = [
     tags: ['JavaScript', 'HTML', 'CSS'],
     emoji: '🔢',
     color: '#f472b6',
-    demo: 'https://laumty.github.io/calculadora',
+    demo: 'https://calculadora-mu-brown.vercel.app/',
     github: 'https://github.com/Laumty/calculadora',
   },
 ]
